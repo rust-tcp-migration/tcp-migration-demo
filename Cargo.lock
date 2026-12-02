@@ -1734,6 +1734,7 @@ dependencies = [
  "rocket",
  "rocket_ws",
  "tokio",
+ "tokio-rustls",
  "tonic",
  "tonic-health",
 ]
