@@ -13,3 +13,6 @@
 [submodule "tcp-migration"]
 	path = tcp-migration
 	url = git@github.com:rust-tcp-migration/tcp-migration.git
+[submodule "tokio-rustls"]
+	path = tokio-rustls
+	url = git@github.com:rust-tcp-migration/tokio-rustls.git
